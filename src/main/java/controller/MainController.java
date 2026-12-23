@@ -1,5 +1,34 @@
-package main.java.controller;
+package controller;
 
+import javafx.scene.control.Label;
+import javafx.scene.control.Tab;
+import view.MainView;
+
+/**
+ * Creates each module's view and controller and puts the views in the window.
+ *
+ * @author Name Surname (Student ID)
+ */
 public class MainController {
-    
+
+    private MainView view;
+
+    public MainController(MainView view) {
+        this.view = view;
+
+        // Placeholder tabs so the window runs today.
+        // Each member replaces their line with their real view + controller, e.g.
+        //   AssessmentView av = new AssessmentView();
+        //   new AssessmentController(av);
+        //   view.addTab(av);
+        view.addTab(placeholder("Memberships"));
+        view.addTab(placeholder("Assessments"));
+        view.addTab(placeholder("Training"));
+        view.addTab(placeholder("Shop"));
+        view.addTab(placeholder("Facilities"));
+    }
+
+    private Tab placeholder(String title) {
+        return new Tab(title, new Label(title + " tab: coming soon"));
+    }
 }

@@ -1,4 +1,4 @@
-package main.java.model.shop;
+package model.shop;
 
 public class Apparel {
     

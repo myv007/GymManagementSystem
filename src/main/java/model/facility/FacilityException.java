@@ -1,4 +1,4 @@
-package main.java.model.facility;
+package model.facility;
 
 public class FacilityException {
     

@@ -1,4 +1,4 @@
-package main.java.model.training;
+package model.training;
 
 public class TraingPackage {
     

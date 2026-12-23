@@ -1,4 +1,4 @@
-package main.java.model.membership;
+package model.membership;
 
 public class MonthlyPlan {
     

@@ -1,4 +1,4 @@
-package main.java.datastore;
+package datastore;
 
 public class DataObserver {
     

@@ -1,5 +1,8 @@
-package main.java.model.assessment;
+package model.assessment;
 
-public class Assessment {
+public abstract class Assessment {
+
+    private int assessmentId;
+    private String memberName;
     
 }

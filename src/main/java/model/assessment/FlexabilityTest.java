@@ -1,4 +1,4 @@
-package main.java.model.assessment;
+package model.assessment;
 
 public class FlexabilityTest {
     
