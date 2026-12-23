@@ -7,7 +7,7 @@ import view.MainView;
 /**
  * Creates each module's view and controller and puts the views in the window.
  *
- * @author Name Surname (Student ID)
+ * @author Mievee (22401288)
  */
 public class MainController {
 
