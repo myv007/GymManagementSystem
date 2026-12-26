@@ -1,5 +1,5 @@
 package model.facility;
 
-public class SunaBooking {
+public class SaunaBooking {
     
 }
