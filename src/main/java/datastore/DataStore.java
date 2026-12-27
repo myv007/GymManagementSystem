@@ -1,5 +1,6 @@
 package datastore;
 
-public class DataStore {
+public interface DataStore {
+} DataStore {
     
 }

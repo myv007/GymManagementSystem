@@ -80,6 +80,4 @@ public abstract class Assessment {
             throw new AssessmentException("Unknown assessment line: " + line);
         }
     }
-    
-
 }
