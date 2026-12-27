@@ -24,14 +24,14 @@ public class BmiAssessment extends Assessment {
     public void setWeightKg(double weightKg) throws AssessmentException {
 
         if (weightKg < 30 || weightKg > 250) {
-            throw new AssessmentException("Weight is outside the acceptable range 30–250 kg. Please seek medical assessment before proceeding.")
+            throw new AssessmentException("Weight is outside the acceptable range 30–250 kg. Please seek medical assessment before proceeding.");
         }
          this.weightKg = weightKg;
     }
 
     public void setHeightM(double heightM) throws AssessmentException { 
         if (heightM < 0.5 || heightM > 2.5) {
-            throw new AssessmentException("Weight is outside the acceptable range 30–250 kg. Please seek medical assessment before proceeding.")
+            throw new AssessmentException("Weight is outside the acceptable range 30–250 kg. Please seek medical assessment before proceeding.");
         }
         this.heightM = heightM;
     }
