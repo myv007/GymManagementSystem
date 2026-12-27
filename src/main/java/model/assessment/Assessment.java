@@ -22,7 +22,7 @@ public abstract class Assessment {
          return age;
     }
 
-    public void setMemberName(Sting memberName) throws AssessmentException {
+    public void setMemberName(String memberName) throws AssessmentException {
         if (memberName == null || memberName.trim().isEmpty()) {
             throw new AssessmentException("Member name cannot be empty.");
         } if (memberName.matches(".*\\p{P}.*")){
@@ -32,7 +32,7 @@ public abstract class Assessment {
 
     }
 
-    public void setAge(int age) thorws AssessmentException {
+    public void setAge(int age) throws AssessmentException {
         if (age < 12 || age > 90 ) {
             throw new AssessmentException("Age must be between 12 and 90.");
         }
@@ -41,7 +41,7 @@ public abstract class Assessment {
     
     public abstract int calculateScore();
     public abstract String getType();
-    public abstract String toCsvline();
+    public abstract String toCsvLine();
 
     public String getLevel() {
         int score = calculateScore();
