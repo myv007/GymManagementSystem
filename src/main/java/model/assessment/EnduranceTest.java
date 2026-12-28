@@ -1,6 +1,6 @@
 package model.assessment;
 
-//@author Mievee Uyu 221401288
+//@author Mievee Uyu 22401288
 //recoreds how a member by how fast they run in kilometer per mintue
 
 public class EnduranceTest extends Assessment {
@@ -19,7 +19,7 @@ public class EnduranceTest extends Assessment {
 
     public void setDistanceKm(double distanceKm) throws AssessmentException {
         if (distanceKm < 0.5 || distanceKm > 42.2) {
-            throw new AssessmentException("Distance must be between 0.5 and 42.5 km.");
+            throw new AssessmentException("Distance must be between 0.5 and 42.2 km.");
         }
         this.distanceKm = distanceKm;
     }

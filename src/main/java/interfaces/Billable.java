@@ -1,7 +1,7 @@
 package interfaces;
     
     /**
-    @author Mievee
+    @author Mievee Uyu 22401288
     */
 public interface Billable {
     

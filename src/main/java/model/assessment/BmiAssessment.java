@@ -1,6 +1,6 @@
 package model.assessment;
 
-//author Mievee Uyu (22401288)
+//@author Mievee Uyu (22401288)
 
 public class BmiAssessment extends Assessment {
 
@@ -31,7 +31,7 @@ public class BmiAssessment extends Assessment {
 
     public void setHeightM(double heightM) throws AssessmentException { 
         if (heightM < 0.5 || heightM > 2.5) {
-            throw new AssessmentException("Weight is outside the acceptable range 30–250 kg. Please seek medical assessment before proceeding.");
+            throw new AssessmentException("Weight is outside the acceptable range 0.5 – 2.5 M. Please seek medical assessment before proceeding.");
         }
         this.heightM = heightM;
     }
