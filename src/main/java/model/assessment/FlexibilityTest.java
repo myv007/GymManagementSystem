@@ -36,6 +36,6 @@ public class FlexibilityTest extends Assessment {
     }
     @Override
     public String toCsvLine() {
-        return "Flexibility," + getMemberName() + "," + getAge() + "," + reachCm;
+        return "FLEXIBILITY," + getMemberName() + "," + getAge() + "," + reachCm;
     }
 }

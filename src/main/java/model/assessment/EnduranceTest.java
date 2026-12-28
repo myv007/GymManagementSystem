@@ -47,6 +47,6 @@ public class EnduranceTest extends Assessment {
     }
     @Override
     public  String toCsvLine() {
-        return "Endurance," + getMemberName() + "," + getAge() + "," + distanceKm + "," + mintues;
+        return "ENDURANCE," + getMemberName() + "," + getAge() + "," + distanceKm + "," + mintues;
     }
 }
