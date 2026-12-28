@@ -1,5 +1,9 @@
 package model.facility;
 
-public class FacilityException {
-    
+/** @author Astley Jorge (22408194) */
+public class FacilityException extends Exception {
+
+    public FacilityException(String message) {
+        super(message);
+    }
 }
