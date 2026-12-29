@@ -8,11 +8,11 @@ CMPE313 / ISYE313 Object Oriented Programming, Cyprus International University, 
 
 | Student ID | Name | Module | Shared part |
 | --- | --- | --- | --- |
-| TODO | TODO | A: Memberships | `DataStore` |
+| 22412815 | Mohamed	Abdelrahman | A: Memberships | `DataStore` |
 | 22401288 | Mievee Uyu | B: Fitness assessments | `DataObserver` |
-| TODO | TODO | C: Personal training | `DataManager` |
-| TODO | TODO | D: Gym shop | `Main`, `MainView`, `MainController` |
-| TODO | TODO | E: Facility bookings | `Billable`, UML diagram, README |
+| 22410154 | Amazu Wisdom	Chijioke | C: Personal training | `DataManager` |
+| 22408428 | Ali	Ibrahim | D: Gym shop | `Main`, `MainView`, `MainController` |
+| 22408194 | Astley	Jorge  | E: Facility bookings | `Billable`, UML diagram, README |
 
 ## How to run
 
