@@ -1,23 +1,25 @@
+
 package controller;
 
 import javafx.scene.control.Label;
 import javafx.scene.control.Tab;
+
 import view.AssessmentView;
+import view.TrainingView;
 import view.MainView;
 
+// Creates each module's view and controller and puts the views in the window.
+// @author Wisdom Chijioke, Mievee Uyu 22401288
 
-//Creates each module's view and controller and puts the views in the window.
- 
-//@author Mievee Uyu 22401288
- 
 public class MainController {
 
     private MainView view;
 
     public MainController(MainView view) {
+
         this.view = view;
 
-        // Each member replaces their placeholder line with their real view + controller.
+        // Memberships
         view.addTab(placeholder("Memberships"));
 
         // Assessments
@@ -25,8 +27,15 @@ public class MainController {
         new AssessmentController(assessmentView);
         view.addTab(assessmentView);
 
-        view.addTab(placeholder("Training"));
+        // Training
+        TrainingView trainingView = new TrainingView();
+        new TrainingController(trainingView);
+        view.addTab(trainingView);
+
+        // Shop
         view.addTab(placeholder("Shop"));
+
+        // Facilities
         view.addTab(placeholder("Facilities"));
     }
 
