@@ -5,11 +5,13 @@ import javafx.scene.control.Label;
 import javafx.scene.control.Tab;
 
 import view.AssessmentView;
+import view.FacilityView;
 import view.TrainingView;
 import view.MainView;
 
 // Creates each module's view and controller and puts the views in the window.
 // @author Wisdom Chijioke, Mievee Uyu 22401288
+// @author Astley Jorge (22408194)
 
 public class MainController {
 
@@ -36,7 +38,9 @@ public class MainController {
         view.addTab(placeholder("Shop"));
 
         // Facilities
-        view.addTab(placeholder("Facilities"));
+        FacilityView facilityView = new FacilityView();
+        new FacilityController(facilityView);
+        view.addTab(facilityView);
     }
 
     private Tab placeholder(String title) {

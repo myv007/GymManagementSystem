@@ -6,6 +6,8 @@ import model.training.TrainingException;
 import model.training.TrainingPackage;
 import model.assessment.Assessment;
 import model.assessment.AssessmentException;
+import model.facility.FacilityBooking;
+import model.facility.FacilityException;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -15,15 +17,19 @@ import java.util.Scanner;
 // Loads and saves application data.
 // @author Wisdom Chijioke 22410154
 // @author Mievee Uyu 22401288
+// @author Astley Jorge (22408194)
 
 public class DataManager implements DataObserver {
 
     private static final String TRAINING_FILE = "data/training.csv";
     private static final String ASSESSMENT_FILE = "data/assessments.csv";
+    private static final String FACILITY_FILE = "data/facilities.csv";
+
     // Load training packages from CSV
     public void loadAll() {
 
         loadAssessments();
+        loadFacilities();
 
         File file = new File(TRAINING_FILE);
 
@@ -66,6 +72,7 @@ public class DataManager implements DataObserver {
     // Save training packages to CSV
     public void saveAll() {
         saveAssessments();
+        saveFacilities();
 
         File file = new File(TRAINING_FILE);
 
@@ -119,4 +126,34 @@ private void saveAssessments() {
         System.out.println("Could not save assessments: " + ex.getMessage());
     }
 }
+
+    // Load facility bookings from CSV
+    private void loadFacilities() {
+        try (Scanner scanner = new Scanner(new File(FACILITY_FILE))) {
+            while (scanner.hasNextLine()) {
+                String line = scanner.nextLine().trim();
+                if (line.isEmpty()) {
+                    continue;
+                }
+                try {
+                    DataStore.getInstance().addBooking(FacilityBooking.fromCsvLine(line));
+                } catch (FacilityException | NumberFormatException ex) {
+                    System.out.println("Skipping invalid facility record: " + line);
+                }
+            }
+        } catch (FileNotFoundException ex) {
+            System.out.println("Facility file not found. Starting empty.");
+        }
+    }
+
+    // Save facility bookings to CSV
+    private void saveFacilities() {
+        try (PrintWriter writer = new PrintWriter(new File(FACILITY_FILE))) {
+            for (FacilityBooking booking : DataStore.getInstance().getBookings()) {
+                writer.println(booking.toCsvLine());
+            }
+        } catch (FileNotFoundException ex) {
+            System.out.println("Could not save facility bookings: " + ex.getMessage());
+        }
+    }
 }
