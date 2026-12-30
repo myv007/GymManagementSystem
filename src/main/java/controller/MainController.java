@@ -8,11 +8,12 @@ import view.AssessmentView;
 import view.FacilityView;
 import view.TrainingView;
 import view.MainView;
+import view.MembershipView;
 
 // Creates each module's view and controller and puts the views in the window.
 // @author Wisdom Chijioke, Mievee Uyu 22401288
 // @author Astley Jorge (22408194)
-
+// @co-author for for Membership part 
 public class MainController {
 
     private MainView view;
@@ -22,7 +23,9 @@ public class MainController {
         this.view = view;
 
         // Memberships
-        view.addTab(placeholder("Memberships"));
+        MembershipView membershipView = new MembershipView();
+        new MembershipController(membershipView);
+        view.addTab(membershipView);
 
         // Assessments
         AssessmentView assessmentView = new AssessmentView();
