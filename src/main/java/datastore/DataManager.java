@@ -8,6 +8,8 @@ import model.assessment.Assessment;
 import model.assessment.AssessmentException;
 import model.facility.FacilityBooking;
 import model.facility.FacilityException;
+import model.membership.Membership;
+import model.membership.MembershipException;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -18,18 +20,21 @@ import java.util.Scanner;
 // @author Wisdom Chijioke 22410154
 // @author Mievee Uyu 22401288
 // @author Astley Jorge (22408194)
-
+// @author Mohamed Abdelrahman 22412815
 public class DataManager implements DataObserver {
 
     private static final String TRAINING_FILE = "data/training.csv";
     private static final String ASSESSMENT_FILE = "data/assessments.csv";
     private static final String FACILITY_FILE = "data/facilities.csv";
 
+    private static final String MEMBERSHIP_FILE = "data/membership.csv";
+
     // Load training packages from CSV
     public void loadAll() {
 
         loadAssessments();
         loadFacilities();
+        loadMemberships();
 
         File file = new File(TRAINING_FILE);
 
@@ -73,6 +78,7 @@ public class DataManager implements DataObserver {
     public void saveAll() {
         saveAssessments();
         saveFacilities();
+        saveMemberships();
 
         File file = new File(TRAINING_FILE);
 
@@ -126,6 +132,37 @@ private void saveAssessments() {
         System.out.println("Could not save assessments: " + ex.getMessage());
     }
 }
+
+    // Load memberships from CSV
+    private void loadMemberships() {
+        try (Scanner scanner = new Scanner(new File(MEMBERSHIP_FILE))) {
+            while (scanner.hasNextLine()) {
+                String line = scanner.nextLine().trim();
+                if (line.isEmpty()) {
+                    continue;
+                }
+                try {
+                    DataStore.getInstance().addMembership(Membership.fromCsvLine(line));
+                } catch (MembershipException | NumberFormatException
+                         | ArrayIndexOutOfBoundsException ex) {
+                    System.out.println("Skipping invalid membership record: " + line);
+                }
+            }
+        } catch (FileNotFoundException ex) {
+            System.out.println("Membership file not found. Starting empty.");
+        }
+    }
+
+    // Save memberships to CSV
+    private void saveMemberships() {
+        try (PrintWriter writer = new PrintWriter(new File(MEMBERSHIP_FILE))) {
+            for (Membership membership : DataStore.getInstance().getMemberships()) {
+                writer.println(membership.toCsvLine());
+            }
+        } catch (FileNotFoundException ex) {
+            System.out.println("Could not save memberships: " + ex.getMessage());
+        }
+    }
 
     // Load facility bookings from CSV
     private void loadFacilities() {
