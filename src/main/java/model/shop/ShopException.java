@@ -1,5 +1,9 @@
 package model.shop;
 
-public class ShopException {
-    
+/** @author Ali Ibrahim (22408428) */
+public class ShopException extends Exception {
+
+    public ShopException(String message) {
+        super(message);
+    }
 }
