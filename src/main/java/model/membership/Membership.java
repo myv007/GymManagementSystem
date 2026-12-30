@@ -2,7 +2,7 @@ package model.membership;
 
 import interfaces.Billable;
 
-// @author Mohamed Abdelrahman (22412815) 
+/** @author Mohamed Abdelrahman (22412815) */
 public abstract class Membership implements Billable {
 
     private String memberName;

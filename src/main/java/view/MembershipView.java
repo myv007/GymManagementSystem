@@ -14,7 +14,7 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import model.membership.Membership;
 
-// @author Mohamed Abdelrahman (22412815) 
+/** @author Mohamed Abdelrahman (22412815) */
 public class MembershipView extends Tab {
 
     private TextField nameField = new TextField();

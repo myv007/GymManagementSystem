@@ -17,8 +17,8 @@ import model.training.OnlinePackage;
 import view.TrainingView;
 
 // Handles actions on the Training tab.
-// @author Wisdom Chijioke
 
+/** @author Wisdom Chijioke (22410154) */
 public class TrainingController implements DataObserver {
 
     private TrainingView view;

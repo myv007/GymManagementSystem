@@ -16,8 +16,8 @@ import javafx.scene.layout.VBox;
 import model.training.TrainingPackage;
 
 // Training tab: form, table, buttons and labels.
-// @author Wisdom Chijioke
 
+/** @author Wisdom Chijioke (22410154) */
 public class TrainingView extends Tab {
 
     private TextField clientNameField = new TextField();

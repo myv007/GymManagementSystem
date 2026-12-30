@@ -1,6 +1,6 @@
 package model.membership;
 
-// @author Mohamed Abdelrahman (22412815) 
+/** @author Mohamed Abdelrahman (22412815) */
 public class PayPerVisitPlan extends Membership {
 
     private int visits;

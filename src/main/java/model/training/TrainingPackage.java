@@ -6,7 +6,7 @@ import interfaces.Billable;
 /**
  * Represents a training package.
  *
- * @author Wisdom Chijioke
+ * @author Wisdom Chijioke (22410154)
  */
 public abstract class TrainingPackage implements Billable {
 

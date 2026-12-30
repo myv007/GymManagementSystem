@@ -13,10 +13,13 @@ import model.shop.ShopItem;
 
 // Central storage for application data.
 // Singleton and Observer pattern.
-// @author Wisdom_Chijioke
-// @author Astley Jorge (22408194)
-// @author Mohamed Abdelrahman 22412815
-// @author Ali Ibrahim (22408428)
+
+/**
+ * @author Wisdom Chijioke (22410154)
+ * @author Astley Jorge (22408194)
+ * @author Mohamed Abdelrahman (22412815)
+ * @author Ali Ibrahim (22408428)
+ */
 public class DataStore {
 
     // Singleton instance

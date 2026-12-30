@@ -4,7 +4,7 @@ package model.training;
 /**
  * Represents an online training package.
  *
- * @author Wisdom CHijioke)
+ * @author Wisdom Chijioke (22410154)
  */
 public class OnlinePackage extends TrainingPackage {
 

@@ -4,7 +4,7 @@ package model.training;
 /**
  * Represents a one-on-one training package.
  *
- * @author Wisdom CHijioke
+ * @author Wisdom Chijioke (22410154)
  */
 public class OneOnOnePackage extends TrainingPackage {
 

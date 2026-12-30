@@ -4,7 +4,7 @@ package model.training;
 /**
  * Represents a partner training package.
  *
- * @author Wisdom Chijioke
+ * @author Wisdom Chijioke (22410154)
  */
 public class PartnerPackage extends TrainingPackage {
 
