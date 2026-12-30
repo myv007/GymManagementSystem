@@ -8,12 +8,13 @@ import interfaces.DataObserver;
 import model.training.TrainingPackage;
 import model.assessment.Assessment;
 import model.facility.FacilityBooking;
+import model.membership.Membership;
 
 // Central storage for application data.
 // Singleton and Observer pattern.
 // @author Wisdom_Chijioke
 // @author Astley Jorge (22408194)
-
+// @author Mohamed Abdelrahman 22412815
 public class DataStore {
 
     // Singleton instance
@@ -27,6 +28,9 @@ public class DataStore {
 
     // Facility booking storage
     private final List<FacilityBooking> bookings = new ArrayList<>();
+
+    // Membership storage
+    private final List<Membership> memberships = new ArrayList<>();
 
     // Observers registered with DataStore
     private final List<DataObserver> observers =
@@ -117,6 +121,26 @@ public class DataStore {
     // Remove a facility booking
     public void removeBooking(FacilityBooking booking) {
         if (bookings.remove(booking)) {
+            notifyObservers();
+        }
+    }
+
+    // Return a copy of all memberships
+    public List<Membership> getMemberships() {
+        return new ArrayList<>(memberships);
+    }
+
+    // Add a membership
+    public void addMembership(Membership membership) {
+        if (membership != null) {
+            memberships.add(membership);
+            notifyObservers();
+        }
+    }
+
+    // Remove a membership
+    public void removeMembership(Membership membership) {
+        if (memberships.remove(membership)) {
             notifyObservers();
         }
     }
