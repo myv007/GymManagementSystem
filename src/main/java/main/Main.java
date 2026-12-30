@@ -15,7 +15,7 @@ import view.MainView;
  * Main class where the application starts.
  *
  * @author Mievee Uyu (22401288)
- * @contributors Wisdom Chijioke (22410154)
+ * @author Wisdom Chijioke (22410154)
  */
 public class Main extends Application {
 

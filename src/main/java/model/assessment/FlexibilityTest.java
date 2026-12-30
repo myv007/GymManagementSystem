@@ -1,8 +1,8 @@
 package model.assessment;
 
-//@author Mievee Uyu 22401288
 // sit and reach test evaluation logic for the flexiblity
 
+/** @author Mievee Uyu (22401288) */
 public class FlexibilityTest extends Assessment {
 
     private double reachCm;

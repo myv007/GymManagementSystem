@@ -16,9 +16,8 @@ import model.assessment.Assessment;
 
 
   //The Assessments tab: form, table, buttons and labels. No logic here.
- 
- // @author Mievee Uyu 22401288
- 
+
+/** @author Mievee Uyu (22401288) */
 public class AssessmentView extends Tab {
 
     private TextField nameField = new TextField();

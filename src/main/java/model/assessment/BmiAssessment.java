@@ -1,7 +1,6 @@
 package model.assessment;
 
-//@author Mievee Uyu (22401288)
-
+/** @author Mievee Uyu (22401288) */
 public class BmiAssessment extends Assessment {
 
     private double weightKg;

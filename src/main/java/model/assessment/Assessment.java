@@ -1,9 +1,9 @@
 package model.assessment;
 
-//@author Mievee Uyu (22401288)
 
 // this class is for a fitness test done by gym member. every test have different score
 
+/** @author Mievee Uyu (22401288) */
 public abstract class Assessment {
 
     private String memberName;

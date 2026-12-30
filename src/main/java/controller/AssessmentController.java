@@ -13,9 +13,8 @@ import view.AssessmentView;
 
 
 //Reacts to the buttons on the Assessments tab and talks to DataStore.
- 
-//@author Mievee Uyu 22401288
- 
+
+/** @author Mievee Uyu (22401288) */
 public class AssessmentController implements DataObserver {
 
     private AssessmentView view;

@@ -17,10 +17,13 @@ import java.io.PrintWriter;
 import java.util.Scanner;
 
 // Loads and saves application data.
-// @author Wisdom Chijioke 22410154
-// @author Mievee Uyu 22401288
-// @author Astley Jorge (22408194)
-// @author Mohamed Abdelrahman 22412815
+
+/**
+ * @author Wisdom Chijioke (22410154)
+ * @author Mievee Uyu (22401288)
+ * @author Astley Jorge (22408194)
+ * @author Mohamed Abdelrahman (22412815)
+ */
 public class DataManager implements DataObserver {
 
     private static final String TRAINING_FILE = "data/training.csv";

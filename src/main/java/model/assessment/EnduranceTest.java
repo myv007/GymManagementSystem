@@ -1,8 +1,8 @@
 package model.assessment;
 
-//@author Mievee Uyu 22401288
 //recoreds how a member by how fast they run in kilometer per mintue
 
+/** @author Mievee Uyu (22401288) */
 public class EnduranceTest extends Assessment {
 
     private double distanceKm;
