@@ -26,7 +26,7 @@ public abstract class Assessment {
         if (memberName == null || memberName.trim().isEmpty()) {
             throw new AssessmentException("Member name cannot be empty.");
         } if (memberName.matches(".*\\p{P}.*")){
-            throw new AssessmentException("Member name cannot conation a punctuation.");
+            throw new AssessmentException("Member name cannot contain punctuation.");
         } 
         this.memberName = memberName.trim();
 

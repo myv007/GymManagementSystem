@@ -28,7 +28,7 @@ public class EnduranceTest extends Assessment {
     }
     public void setMintues(double mintues) throws AssessmentException {
         if (mintues < 1 || mintues > 300 ) {
-            throw new AssessmentException("Time must be between 1 and 300 mintues.");
+            throw new AssessmentException("Time must be between 1 and 300 minutes.");
         }
         this.mintues = mintues;
     }

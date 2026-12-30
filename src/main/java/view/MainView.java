@@ -6,9 +6,7 @@ import javafx.scene.control.TabPane;
 /**
  * The main window: one TabPane that holds the five module tabs.
  * @author Mievee Uyu (22401288)
- * @contributors 
- * guys add ur name, surename and ur student ID here if u edited anythig in the file
- * make sure to add the @contributors first
+ *
  */
 public class MainView {
 
