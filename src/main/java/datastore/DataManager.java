@@ -10,6 +10,8 @@ import model.facility.FacilityBooking;
 import model.facility.FacilityException;
 import model.membership.Membership;
 import model.membership.MembershipException;
+import model.shop.ShopException;
+import model.shop.ShopItem;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -23,6 +25,7 @@ import java.util.Scanner;
  * @author Mievee Uyu (22401288)
  * @author Astley Jorge (22408194)
  * @author Mohamed Abdelrahman (22412815)
+ * @author Ali Ibrahim (22408428)
  */
 public class DataManager implements DataObserver {
 
@@ -31,6 +34,7 @@ public class DataManager implements DataObserver {
     private static final String FACILITY_FILE = "data/facilities.csv";
 
     private static final String MEMBERSHIP_FILE = "data/membership.csv";
+    private static final String SHOP_FILE = "data/shop.csv";
 
     // Load training packages from CSV
     public void loadAll() {
@@ -38,6 +42,7 @@ public class DataManager implements DataObserver {
         loadAssessments();
         loadFacilities();
         loadMemberships();
+        loadShopItems();
 
         File file = new File(TRAINING_FILE);
 
@@ -82,6 +87,7 @@ public class DataManager implements DataObserver {
         saveAssessments();
         saveFacilities();
         saveMemberships();
+        saveShopItems();
 
         File file = new File(TRAINING_FILE);
 
@@ -164,6 +170,37 @@ private void saveAssessments() {
             }
         } catch (FileNotFoundException ex) {
             System.out.println("Could not save memberships: " + ex.getMessage());
+        }
+    }
+
+    // Load shop items from CSV
+    private void loadShopItems() {
+        try (Scanner scanner = new Scanner(new File(SHOP_FILE))) {
+            while (scanner.hasNextLine()) {
+                String line = scanner.nextLine().trim();
+                if (line.isEmpty()) {
+                    continue;
+                }
+                try {
+                    DataStore.getInstance().addShopItem(ShopItem.fromCsvLine(line));
+                } catch (ShopException | NumberFormatException
+                         | ArrayIndexOutOfBoundsException ex) {
+                    System.out.println("Skipping invalid shop record: " + line);
+                }
+            }
+        } catch (FileNotFoundException ex) {
+            System.out.println("Shop file not found. Starting empty.");
+        }
+    }
+
+    // Save shop items to CSV
+    private void saveShopItems() {
+        try (PrintWriter writer = new PrintWriter(new File(SHOP_FILE))) {
+            for (ShopItem item : DataStore.getInstance().getShopItems()) {
+                writer.println(item.toCsvLine());
+            }
+        } catch (FileNotFoundException ex) {
+            System.out.println("Could not save shop items: " + ex.getMessage());
         }
     }
 
