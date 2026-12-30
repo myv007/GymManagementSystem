@@ -26,7 +26,7 @@ You need JDK 21. JavaFX 21 is downloaded automatically by Maven the first time, 
 
 **From a terminal**
 
-- Windows: `.\mvnw.cmd clean javafx:run`
+- Windows(Powershell): `.\mvnw.cmd clean javafx:run` for Bash `./mvnw.cmd clean javafx:run`
 - macOS or Linux: `sh mvnw clean javafx:run`
 
 Run it from the project folder, because the app reads and saves its files in `data/`.
